@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.rbxlx.lock
+*.rbxl.lock
+/4WeeksOnARaft_0.1.0.rbxlx
